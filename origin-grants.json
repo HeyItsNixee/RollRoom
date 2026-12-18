@@ -1,0 +1,671 @@
+{
+ "origins": {
+  "alien": {
+   "traits": [],
+   "tags": [
+    {
+     "slug": "alien-heritage"
+    },
+    {
+     "slug": "extreme-appearance"
+    }
+   ]
+  },
+  "alien-kree": {
+   "traits": [
+    {
+     "slug": "breathe-different"
+    },
+    {
+     "slug": "enhanced-physique"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "alien-heritage"
+    },
+    {
+     "slug": "extreme-appearance"
+    }
+   ]
+  },
+  "alien-shiar": {
+   "traits": [
+    {
+     "slug": "enhanced-physique"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "alien-heritage"
+    },
+    {
+     "slug": "extreme-appearance"
+    }
+   ]
+  },
+  "alien-skrull": {
+   "traits": [],
+   "tags": [
+    {
+     "slug": "alien-heritage"
+    },
+    {
+     "slug": "extreme-appearance"
+    }
+   ]
+  },
+  "atlantean": {
+   "traits": [
+    {
+     "slug": "breathe-different"
+    },
+    {
+     "slug": "enhanced-physique"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "amphibious"
+    },
+    {
+     "slug": "extreme-appearance"
+    }
+   ]
+  },
+  "deviant": {
+   "traits": [],
+   "tags": [
+    {
+     "slug": "extreme-appearance"
+    },
+    {
+     "slug": "hunted"
+    }
+   ]
+  },
+  "eternal": {
+   "traits": [],
+   "tags": [
+    {
+     "slug": "eternally-immortal"
+    },
+    {
+     "slug": "mahd-wyry"
+    }
+   ]
+  },
+  "high-tech": {
+   "traits": [
+    {
+     "slug": "tech-reliance"
+    }
+   ],
+   "tags": []
+  },
+  "high-tech-android": {
+   "traits": [
+    {
+     "slug": "tech-reliance"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "a-i"
+    },
+    {
+     "slug": "extreme-appearance"
+    }
+   ]
+  },
+  "high-tech-battle-suit": {
+   "traits": [
+    {
+     "slug": "tech-reliance"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "extreme-appearance"
+    }
+   ]
+  },
+  "high-tech-cybernetics": {
+   "traits": [
+    {
+     "slug": "tech-reliance"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "extreme-appearance"
+    }
+   ]
+  },
+  "high-tech-pym-particles": {
+   "traits": [
+    {
+     "slug": "tech-reliance"
+    }
+   ],
+   "tags": []
+  },
+  "inhuman": {
+   "traits": [],
+   "tags": [
+    {
+     "slug": "inhuman-genes"
+    }
+   ]
+  },
+  "magic": {
+   "traits": [],
+   "tags": [
+    {
+     "slug": "supernatural"
+    }
+   ]
+  },
+  "magic-chaos-magic": {
+   "traits": [],
+   "tags": [
+    {
+     "slug": "chaotic"
+    },
+    {
+     "slug": "supernatural"
+    }
+   ]
+  },
+  "magic-demonic": {
+   "traits": [],
+   "tags": [
+    {
+     "slug": "cursed"
+    },
+    {
+     "slug": "supernatural"
+    }
+   ]
+  },
+  "magic-sorcery": {
+   "traits": [],
+   "tags": [
+    {
+     "slug": "sorcerous"
+    },
+    {
+     "slug": "supernatural"
+    }
+   ]
+  },
+  "monstrous": {
+   "traits": [
+    {
+     "slug": "monster"
+    }
+   ],
+   "tags": []
+  },
+  "monstrous-vampire": {
+   "traits": [
+    {
+     "slug": "anathema",
+     "name": "Anathema: Garlic/Holy Symbols/Sunshine"
+    },
+    {
+     "slug": "bloodthirsty"
+    },
+    {
+     "slug": "monster"
+    },
+    {
+     "slug": "weakness"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "alternate-form",
+     "name": "Alternate Forms: Bat/Mist/Wolf"
+    },
+    {
+     "slug": "deceased"
+    },
+    {
+     "slug": "imageless"
+    }
+   ]
+  },
+  "monstrous-werewolf": {
+   "traits": [
+    {
+     "slug": "berserker"
+    },
+    {
+     "slug": "monster"
+    },
+    {
+     "slug": "weakness"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "alternate-form",
+     "name": "Alternate Form: Werewolf/Wolf"
+    },
+    {
+     "slug": "extreme-appearance"
+    },
+    {
+     "slug": "lunar-transformation"
+    }
+   ]
+  },
+  "mutant": {
+   "traits": [],
+   "tags": [
+    {
+     "slug": "hounded"
+    },
+    {
+     "slug": "krakoan"
+    },
+    {
+     "slug": "x-gene"
+    }
+   ]
+  },
+  "mythic": {
+   "traits": [],
+   "tags": [
+    {
+     "slug": "supernatural"
+    }
+   ]
+  },
+  "mythic-asgardian": {
+   "traits": [
+    {
+     "slug": "god-heritage"
+    },
+    {
+     "slug": "enhanced-physique"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "supernatural"
+    },
+    {
+     "slug": "worshipped"
+    }
+   ]
+  },
+  "mythic-olympian": {
+   "traits": [
+    {
+     "slug": "god-heritage"
+    },
+    {
+     "slug": "enhanced-physique"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "supernatural"
+    },
+    {
+     "slug": "worshipped"
+    }
+   ]
+  },
+  "special-training": {
+   "traits": [
+    {
+     "slug": "determination"
+    }
+   ],
+   "tags": []
+  },
+  "spirit-of-vengeance": {
+   "traits": [],
+   "tags": [
+    {
+     "slug": "alternate-form",
+     "name": "Alternate Form: Ghost Rider"
+    },
+    {
+     "slug": "cursed"
+    },
+    {
+     "slug": "supernatural"
+    }
+   ]
+  },
+  "symbiote": {
+   "traits": [
+    {
+     "slug": "anathema",
+     "name": "Anathema: Extreme Heat/Extreme Sonics"
+    }
+   ],
+   "tags": []
+  },
+  "unknown": {
+   "traits": [],
+   "tags": [
+    {
+     "slug": "mysterious"
+    }
+   ]
+  },
+  "weird-science": {
+   "traits": [
+    {
+     "slug": "weird"
+    }
+   ],
+   "tags": []
+  },
+  "weird-science-gamma-mutate": {
+   "traits": [
+    {
+     "slug": "weird"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "extreme-appearance"
+    },
+    {
+     "slug": "green-door"
+    },
+    {
+     "slug": "immunity",
+     "name": "Immunity: Gamma Radiation"
+    },
+    {
+     "slug": "radioactive"
+    }
+   ]
+  }
+ },
+ "professions": {
+  "adventurer": {
+   "traits": [
+    {
+     "slug": "fearless"
+    },
+    {
+     "slug": "connections",
+     "name": "Connections: Super Heroes or Villains"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "black-market-access"
+    }
+   ]
+  },
+  "assassin": {
+   "traits": [
+    {
+     "slug": "connections",
+     "name": "Connections: Criminal"
+    },
+    {
+     "slug": "signature-attack"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "streetwise"
+    },
+    {
+     "slug": "villainous"
+    }
+   ]
+  },
+  "criminal": {
+   "traits": [
+    {
+     "slug": "connections",
+     "name": "Connections: Criminal"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "black-market-access"
+    },
+    {
+     "slug": "streetwise"
+    }
+   ]
+  },
+  "educator": {
+   "traits": [
+    {
+     "slug": "connections",
+     "name": "Connections: Community"
+    },
+    {
+     "slug": "font-of-information"
+    },
+    {
+     "slug": "presence"
+    }
+   ],
+   "tags": []
+  },
+  "engineer": {
+   "traits": [
+    {
+     "slug": "gearhead"
+    },
+    {
+     "slug": "inventor"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "lab-access"
+    }
+   ]
+  },
+  "entertainer": {
+   "traits": [
+    {
+     "slug": "famous"
+    },
+    {
+     "slug": "presence"
+    },
+    {
+     "slug": "public-speaking"
+    }
+   ],
+   "tags": []
+  },
+  "health-care-worker": {
+   "traits": [
+    {
+     "slug": "clinician"
+    },
+    {
+     "slug": "first-aid"
+    }
+   ],
+   "tags": []
+  },
+  "investigator": {
+   "traits": [
+    {
+     "slug": "connections",
+     "name": "Connections: Police"
+    },
+    {
+     "slug": "interrogation"
+    },
+    {
+     "slug": "investigation"
+    }
+   ],
+   "tags": []
+  },
+  "journalist": {
+   "traits": [
+    {
+     "slug": "audience"
+    },
+    {
+     "slug": "connections",
+     "name": "Connections: Sources"
+    },
+    {
+     "slug": "pundit"
+    }
+   ],
+   "tags": []
+  },
+  "law-enforcer": {
+   "traits": [
+    {
+     "slug": "interrogation"
+    },
+    {
+     "slug": "investigation"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "authority"
+    },
+    {
+     "slug": "backup"
+    }
+   ]
+  },
+  "lawyer": {
+   "traits": [
+    {
+     "slug": "dealmaker"
+    },
+    {
+     "slug": "legal-eagle"
+    },
+    {
+     "slug": "public-speaking"
+    }
+   ],
+   "tags": []
+  },
+  "leader": {
+   "traits": [
+    {
+     "slug": "presence"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "authority"
+    },
+    {
+     "slug": "powerful"
+    }
+   ]
+  },
+  "military": {
+   "traits": [
+    {
+     "slug": "battle-ready"
+    },
+    {
+     "slug": "connections",
+     "name": "Connections: Military"
+    },
+    {
+     "slug": "situational-awareness"
+    }
+   ],
+   "tags": []
+  },
+  "outsider": {
+   "traits": [
+    {
+     "slug": "connections",
+     "name": "Connections: Outsiders"
+    },
+    {
+     "slug": "fresh-eyes"
+    },
+    {
+     "slug": "stranger"
+    }
+   ],
+   "tags": []
+  },
+  "scientist": {
+   "traits": [
+    {
+     "slug": "inventor"
+    },
+    {
+     "slug": "scientific-expertise"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "lab-access"
+    }
+   ]
+  },
+  "spy": {
+   "traits": [
+    {
+     "slug": "connections",
+     "name": "Connections: Espionage"
+    },
+    {
+     "slug": "leverage"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "black-market-access"
+    }
+   ]
+  },
+  "student": {
+   "traits": [
+    {
+     "slug": "quick-learner"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "mentor"
+    },
+    {
+     "slug": "obligation",
+     "name": "Obligation: School"
+    }
+   ]
+  },
+  "tycoon": {
+   "traits": [
+    {
+     "slug": "connections",
+     "name": "Connections: Celebrities"
+    },
+    {
+     "slug": "famous"
+    }
+   ],
+   "tags": [
+    {
+     "slug": "rich"
+    }
+   ]
+  }
+ }
+}
