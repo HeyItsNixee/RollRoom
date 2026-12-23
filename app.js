@@ -2632,18 +2632,23 @@ function swapMark(c, size, wrap) {
   if (prev && sw && sw.v === c.avatarV && now - sw.t < 1500 && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) { wrap.classList.add('swap'); setTimeout(() => wrap.classList.remove('swap'), 900); }
 }
 const DEFAULT_CUT = { z: 1, x: 0.5, y: 0.22 };
+const AV_READY = new Set();
 function avatarFor(c, size = '') {
-  const wrap = h('span', { class: 'av-wrap' + (size ? ' ' + size : ''), 'aria-hidden': 'true' },
-    h('span', { class: 'avatar initial', text: (c.name || '?').charAt(0).toUpperCase() }));
+  const letter = h('span', { class: 'avatar initial', text: (c.name || '?').charAt(0).toUpperCase() });
+  const wrap = h('span', { class: 'av-wrap' + (size ? ' ' + size : ''), 'aria-hidden': 'true' }, letter);
   let fr = c.fr ? (size === 'big' ? c.fr.pt : c.frKind === 'tk' ? c.fr.tk : (c.fr.ic || c.fr.tk)) : null;
   if (!fr && size !== 'big') fr = { ...DEFAULT_CUT };
   swapMark(c, size, wrap);
   if (c.avatarV) {
     const base = `/api/rooms/${S.code}/avatar/${encodeURIComponent(c.id)}?v=${c.avatarV}${size === 'big' || fr ? '' : '&s=small'}`;
-    const img = h('img', { class: 'avatar over', src: base, alt: '', draggable: 'false', decoding: 'async' });
+    const ready = AV_READY.has(base);
+    const img = h('img', { class: 'avatar over', src: base, alt: '', draggable: 'false', decoding: ready ? 'sync' : 'async' });
+    if (ready) letter.style.setProperty('visibility', 'hidden');
+    img.addEventListener('load', () => { AV_READY.add(base); letter.style.setProperty('visibility', 'hidden'); });
     const waits = [8000, 25000, 60000];
     let tries = 0;
     img.addEventListener('error', () => {
+      AV_READY.delete(base); letter.style.removeProperty('visibility');
       if (tries >= waits.length) return img.remove();
       const n = ++tries;
       setTimeout(() => { if (img.isConnected) img.src = `${base}&r=${n}`; }, waits[n - 1]);
