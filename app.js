@@ -5393,9 +5393,10 @@ function updateRoll(entry) {
   if ((entry.rev || 0) <= (known.rev || 0)) return;
   S.entries.set(entry.id, entry);
   const added = (entry.changes || []).slice((known.changes || []).length);
-  const own = EDGE_FLY.has(entry.id) || MY_ROLLS.has(entry.id);
+  const own = EDGE_FLY.has(entry.id);
   EDGE_FLY.delete(entry.id);
-  const flight = own && added.length ? flyChanges(entry, added) : null;
+  const tumble = own && added.length ? flyChanges(entry, added) : null;
+  const flight = tumble ? Promise.race([tumble, new Promise((r) => setTimeout(r, 4000))]) : null;
   const apply = () => {
     rollSound(known, entry);
     if (S.sel && S.sel.id === entry.id) S.sel = null;
